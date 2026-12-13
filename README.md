@@ -52,7 +52,7 @@
 </p>
 
 
----
+
 
 ### `CONNECT WITH ME`
 
@@ -74,7 +74,6 @@
   </a>
 </p>
 
----
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161B22,100:00D68F&height=100&section=footer" alt="Footer" />
