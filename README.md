@@ -65,6 +65,10 @@
   <a href="mailto:ibrahim.elwan.dev@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
+<a href="https://www.instagram.com/ibrahim___elwan/">
+  <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" />
+</a>
+
 </p>
 
 
