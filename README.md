@@ -42,7 +42,7 @@
 
 ### ` PROBLEM SOLVING`
 
-<p align="center">
+<p align="left">
   <a href="https://codeforces.com/profile/ElwanDEV">
     <img src="https://img.shields.io/badge/Codeforces-Profile-1F8ACB?style=flat-square&logo=codeforces&logoColor=white" alt="Codeforces Profile" />
   </a>
